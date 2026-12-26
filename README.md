@@ -5,15 +5,16 @@ TokenPocket Holiday Creator Challenge entry by @nayrbryanGaming.
 | Platform | Post | Account | Views |
 |---|---|---|---|
 | X thread (9 posts) | https://x.com/nayrbryanGaming/status/2136646875155718379 | @nayrbryanGaming | 54 |
-| YouTube | https://youtu.be/yzlccmRlKhQ | @Bryan_Kwandou | 2 |
+| YouTube | https://youtu.be/yzlccmRlKhQ | @Bryan_Kwandou | 5 |
 | TikTok | https://www.tiktok.com/@nayrbryan_gaming/video/7723435080244432148 | @nayrbryan_gaming | 6 |
-| **Combined** | | | **62** |
+| **Combined** | | | **65** |
 
-Views recorded on December 26, 2026, about 04:00 UTC, from the public post pages. They will be updated before the deadline.
+Views recorded on December 26, 2026: X and TikTok from the public post pages, YouTube from YouTube Studio. They will be updated before the deadline.
 
 ## Screenshots
 - [X post 1 with its view count](1-x-post-views.png)
 - [YouTube video page](2-youtube-views.png)
 - [TikTok video page](3-tiktok-post.png)
+- [YouTube Studio analytics, since published (5 views, Dec 26, 2026, 11:34)](4-youtube-studio-analytics.png)
 
 All three posts cover the Solana network fee with Pay With, stablecoin gas on Ethereum, BNB Chain, Base, Polygon, Arbitrum and TRON, and Gas-Free transfers plus the TRON Daily Subsidy. Each post carries #TokenPocket #StablecoinWallet and an official TokenPocket tutorial link.
